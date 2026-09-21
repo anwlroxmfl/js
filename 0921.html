@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .clicked {
+        background-color: black;
+        color: white;
+    }
+
+    .none {
+        list-style-type: none;
+    }
+</style>
+
+<body>
+    <h1 id="title">Title</h1>
+    <p>연습용 웹페이지</p>
+    <p>레드향을 소개해봅시다</p>
+    <div id="profile">
+        <p class="user clicked">이름: 레드향</p>
+        <p class="user">원산지: 어딘가</p>
+        <p class="user">tel.031-000-0000</p>
+        <img src="image.jpg" alt="레드향">
+    </div>
+    <p>레드향은 레드향이고 레드향은 레드향이며 레드향은 레드향이다</p>
+
+    <input type="text">
+    <button>Click</button>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <form action="order">
+        <fieldset>
+            <legend>상품 정보</legend>
+            <ul class="none">
+                <li>
+                    <label for="field" for="product">상품: </label>
+                    <input type="text" class="input-box" id="product" name="product">
+                </li>
+                <li>
+                    <label class="field" for="num">갯수: </label>
+                    <input type="text" class="input-box" id="num" name="num">
+                </li>
+            </ul>
+        </fieldset>
+
+        <fieldset>
+            <legend>주문 정보</legend>
+            <ul class="none">
+                <li>
+                    <label for="field" for="product">이름: </label>
+                    <input type="text" class="input-box" id="order-name" name="order-name">
+                </li>
+                <li>
+                    <label class="field" for="num">연락처: </label>
+                    <input type="text" class="input-box" id="tel" name="tel">
+                </li>
+                <li>
+                    <label class="field" for="address">주소: </label>
+                    <input type="text" class="input-box" id="address" name="address">
+                </li>
+            </ul>
+        </fieldset>
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+        <select name="major" id="major">
+            <option value="archi">건축공학과</option>
+            <option value="maechanic">기계공학과</option>
+            <option value="indust">산업공학과</option>
+            <option value="elec">전기전자공학과</option>
+            <option value="computer">컴퓨터공학과</option>
+            <option value="chemical">화학공학과</option>
+        </select>
+
+        <fieldset>
+            <legend>음식</legend>
+            <p>먹고 싶은 음식을 고르세요.</p>
+            <label><input type="radio" name="food" value="chicken"> 치킨</label>
+            <label><input type="radio" name="food" value="sushi"> 초밥</label>
+            <label><input type="radio" name="food" value="pizza"> 피자</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>과목</legend>
+            <p>수강하고 싶은 과목을 고르세요.</p>
+            <label><input type="checkbox" id="sub" name="subject" value="HTML"> HTML</label>
+            <label><input type="checkbox" id="sub" name="subject" value="CSS"> CSS</label>
+            <label><input type="checkbox" id="sub" name="subject" value="JS"> JS</label>
+        </fieldset>
+    </form>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+
+</html>
